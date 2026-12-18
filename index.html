@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+  
+  <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Libraries' stylesheet-->
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Animate -->
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+
+<body>
+
+    <header>
+    <nav class="navbar navbar-expand-lg bg-light border-bottom border-primary border-5">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"> <img src="images/SVG/logo.svg" width=100 alt="TNT Fries"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-lg-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item d-flex align-items-center">
+              <button type="button" class="btn btn-sm btn-primary rounded-pill">Order Now</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+    
+  <section class="hero">
+      <div class="hero_banner">
+          <picture>
+            <source media="(max-width: 768px)" srcset="images/Webp/herobanner_1_2400_1x.webp">
+            <source media="(min-width: 769px)" srcset="images/Webp/herobanner_1_800_1x.webp">
+            <img src="images/Webp/herobanner_1_2400_1x.webp" alt="Hero Banner" class="hero_banner">
+          </picture>
+
+      </div>
+        <div class="hero_text">
+          <h1>We let our food do the talking. Take a bite.</h1>
+          <p>We're your go-to destination for a delicious and satisfying fast food experience on wheels!</p>
+          <a href="./menu.html" class="btn btn-primary rounded-pill">View Our Menu</a>
+          <a href="#" class="btn btn-secondary rounded-pill">Place an Order</a>
+      </div>
+  </section>
+
+  <section class="CTA">
+    <div  data-aos="fade-left" class="container-fluid">
+      <div class="row align-items-center gy-3">
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+          <div class="card-primary">
+            <div class="card-body">
+              <h3>Feeling Hungry?</h3>
+              <p class="card-text">You can find a wide variety of fry truck food. From our fresh, crispy fries and our delicious spring rolls to our award-winning smash burgers. </p>
+              <p>Customize. Mix & match. Do your thing.</p>
+              <a href="./menu.html" class="btn btn-primary rounded-pill">View Menu</a>
+              <a href="#" class="btn btn-secondary rounded-pill">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+          <div>
+            <img src="images/Webp/poutine.webp" class="rounded" alt="poutine" style="max-width:100%;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div  data-aos="fade-right" class="container-fluid">
+      <div class="row align-items-center gy-3">
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+          <div>
+            <img src="images/Webp/truck_1_800_1x.webp" class="rounded" alt="foodtruck" style="max-width:100%;">
+          </div>
+        </div>
+        <div class="col-12 col-md-6 d-flex justify-content-center">
+          <div class="card-secondary" >
+            <div class="card-body">
+              <h4>Who We Are</h4>
+              <p class="card-text">We are a locally owned food-truck with two spots, one located in Nepean, and the other located in Cyrville. We offer a large variety of options. </p>
+              <p>Come check us out! you will be greeted with kindness and scrumptious food. </p>
+              <a href="./about.html" class="btn btn-primary rounded-pill">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="overflow-hidden">
+    <div class="container-fluid">
+      <div data-aos="fade-up" class="row gy-3">
+        <div class="col-12 col-sm-4">
+          <h4>Our Locations</h4>
+          <p><img src="images/SVG/marker.svg" width="15" height="15" alt="Location">31 Northside Rd, Nepean, ON K2H 5Z5</p>
+          <p><img src="images/SVG/marker.svg" width="15" height="15" alt="Location">117 Cyrville road, Ottawa ON K1J 7S6</p>
+        </div>
+
+        <div class="col-12 col-sm-3">
+          <h4>Contacts</h4>
+            <ul class="list-unstyled">
+              <li><img src="images/SVG/Social Icons.svg" width="15" height="15" alt="Facebook"> Facebook</li>
+              <li><img src="images/SVG/insta.svg" width="15" height="15" alt="Instagram"> Instagram</li>
+              <li><img src="images/SVG/envelope.svg" width="15" height="15" alt="Email"> Email</li>
+            </ul>
+        </div>
+
+        <div class="col-12 col-md-5 d-flex justify-content-end crop-box ">
+          <img src="images/SVG/burger.svg" class="img-fluid footer-burger ms-auto" alt="burger">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+
+
+<!-- Libraries' scripts -->
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+<!-- Setup code for library -->
+  <!-- AOS -->
+  <script>
+    AOS.init();
+  </script>
+
+
+</body>
+</html>
+
+
+
+
+

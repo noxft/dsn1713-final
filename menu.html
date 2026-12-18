@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Page</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@400&display=swap" rel="stylesheet">
+
+    <!-- Libraries' stylesheet-->
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Animate -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg bg-light border-bottom border-primary border-5">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"> <img src="images/SVG/logo.svg" width=100 alt="TNT Fries"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-lg-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./about.html">About</a>
+            </li>
+            <li class="nav-item d-flex align-items-center">
+              <button type="button" class="btn btn-sm btn-primary rounded-pill">Order Now</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="menu">
+    <div class="row align-items-start animate__animated animate__bounceIn">
+      <div class="col-9 justify-content-start">
+        <h2 class="menu-title">The Menu</h2>
+        <h4 class="signature">Check out our signature items</h4>
+        <div class="search">
+          <input type="search" placeholder="Search Menu Here.." aria-label="Search menu">
+          <button type="button" aria-label="Search">
+            <img src="images/SVG/Search.svg" alt="search button">
+          </button>
+        </div>
+      </div>
+      <div class="col-3 justify-content-center">
+        <img src="images/SVG/fry guy.svg" class="img-fluid ms-auto" alt="fries" style="max-width:100%;">
+      </div>
+    </div>
+      <div class="filter">
+        <a class="active" href="#">Burgers</a>
+        <a href="#">Fries</a>
+        <a href="#">Hot Dogs</a>
+        <a href="#">Poutine</a>
+        <a href="#">Extras</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-items animate__animated animate__headShake">
+    <div class="row align-items-start gy-3">
+      <div class="col-12 col-md-4 d-flex justify-content-center">
+        <div class="card-quinary">
+          <img src="images/Webp/smashburger.webp" class="card-img-top rounded mb-4" alt="burger">
+          <div class="card-body">
+            <h4 class="card-title">T&T Smashburger</h4>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+            <a href="#" class="btn btn-tertiary rounded-pill">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 d-flex justify-content-center">
+        <div class="card-senary">
+          <img src="images/Webp/chickenburger.webp" class="card-img-top rounded mb-4" alt="burger">
+          <div class="card-body">
+            <h4 class="card-title">Chicken Burger</h4>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+            <a href="#" class="btn btn-primary rounded-pill">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 d-flex justify-content-center">
+        <div class="card-quinary">
+          <img src="images/Webp/baconcheeseburger.webp" class="card-img-top rounded mb-4" alt="burger">
+          <div class="card-body">
+            <h4 class="card-title">Bacon Cheeseburger</h4>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+            <a href="#" class="btn btn-tertiary rounded-pill">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-4 d-flex justify-content-center">
+        <div class="card-senary">
+          <img src="images/Webp/chiliburger.webp" class="card-img-top rounded mb-4" alt="burger">
+          <div class="card-body">
+            <h4 class="card-title">Chili Burger</h4>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+            <a href="#" class="btn btn-primary rounded-pill">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 d-flex justify-content-center">
+        <div class="card-quinary">
+          <img src="images/Webp/nashvillechicken.webp" class="card-img-top rounded mb-4" alt="burger">
+          <div class="card-body">
+            <h4 class="card-title">Nashville Chicken</h4>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+            <a href="#" class="btn btn-tertiary rounded-pill">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 d-flex justify-content-center">
+        <div class="card-senary">
+          <img src="images/Webp/triplesmash.webp" class="card-img-top rounded mb-4" alt="burger">
+          <div class="card-body">
+            <h4 class="card-title">T&T Triple Smash</h4>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+            <a href="#" class="btn btn-primary rounded-pill">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <footer class="overflow-hidden">
+    <div class="container-fluid">
+      <div data-aos="fade-up" class="row gy-3">
+        <div class="col-12 col-sm-4">
+          <h4>Our Locations</h4>
+          <p><img src="images/SVG/marker.svg" width="15" height="15" alt="Location">31 Northside Rd, Nepean, ON K2H 5Z5</p>
+          <p><img src="images/SVG/marker.svg" width="15" height="15" alt="Location">117 Cyrville road, Ottawa ON K1J 7S6</p>
+        </div>
+
+        <div class="col-12 col-sm-3">
+          <h4>Contacts</h4>
+            <ul class="list-unstyled">
+              <li><img src="images/SVG/Social Icons.svg" width="15" height="15" alt="Facebook"> Facebook</li>
+              <li><img src="images/SVG/insta.svg" width="15" height="15" alt="Instagram"> Instagram</li>
+              <li><img src="images/SVG/envelope.svg" width="15" height="15" alt="Email"> Email</li>
+            </ul>
+        </div>
+
+        <div class="col-12 col-md-5 d-flex justify-content-end crop-box ">
+          <img src="images/SVG/burger.svg" class="img-fluid footer-burger ms-auto" alt="burger">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"></script>
+
+
+<!-- Libraries' scripts -->
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+<!-- Setup code for library -->
+  <!-- AOS -->
+  <script>
+    AOS.init();
+  </script>
+
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@400&display=swap" rel="stylesheet">
+    
+    <!-- Libraries' stylesheet-->
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Animate -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg bg-light border-bottom border-primary border-5">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"> <img src="images/SVG/logo.svg" width=100 alt="TNT Fries"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-lg-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./about.html">About</a>
+            </li>
+            <li class="nav-item d-flex align-items-center">
+              <button type="button" class="btn btn-sm btn-primary rounded-pill">Order Now</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="about-us">
+    <div class="container-fluid">
+      <div class="row align-items-start gy-3">
+        <div class="about_text col-12 col-md-5 justify-content-center">
+          <h2>Our Story</h2>
+          <h4>What makes us who we are</h4>
+          <p>Welcome to T&T Fries, your go-to destination for a delicious and satisfying fast food experience on wheels! Nestled at 31 Northside Rd, Nepean, ON K2H 5Z5, our vibrant food truck is a culinary haven for those craving a fusion of flavours and a burst of excitement in every bite.</p>
+          <p>At T&T Fries, we take pride in crafting an eclectic menu that caters to every taste bud. Indulge in the classic goodness of our hot dogs, grilled to perfection and adorned with an array of mouthwatering toppings that will transport you to flavour paradise. Our French fries are a crispy delight, golden brown and seasoned to perfection, offering the ideal crunchy companion to your meal.</p>
+        </div>
+        <div class="col-12 col-md-7 justify-content-center">
+          <img src="images/Webp/truck_1_800_1x.webp" class="rounded" alt="T&T Fries food truck" style="max-width:100%;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="testimonials_text">
+      <h1>What Everyone is Saying</h1>
+    </div>
+      <div data-aos="flip-up" class="container-fluid">
+        <div class="row align-items-start gy-3">
+          <div class="col-12 col-md-4 d-flex justify-content-center">
+            <div class="card-tertiary">
+              <div class="card-body" >
+                <h4>Lisa MacNaughton</h4>
+                <p class="card-text">Found this amazing food truck last summer and was happy to see it was back! Enjoyed yummy hot dogs (plenty of toppings available) and shared delicious fries and the best crispy onion rings. Great service and ample serving sizes were appreciated! </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 d-flex justify-content-center">
+            <div class="card-quaternary" >
+              <div class="card-body" >
+                <h3>Margaret</h3>
+                <p class="card-text">My mom and I come here quite a bit. Their poutine and burgers are very delicious here. The service is amazing and quick, very friendly staff. the prices are very reasonable for what you get. I highly recommend this place. </p>
+              </div>
+            </div>
+          </div>
+            <div class="col-12 col-md-4 d-flex justify-content-center">
+            <div class="card-tertiary" >
+              <div class="card-body" >
+                <h4>Konfident 613</h4>
+                <p class="card-text">If you haven't had a amazing burger, or just spectacular food in general, then you need to try this chip truck, I've tried a lot of chip trucks around Ottawa, mind you I've lived here my whole life, and by far the best truck I've tried here, so bring yourself down to the TNT chip truck, and let your taste buds explode with richful flavouring, and overall fantastic food.</p>
+              </div>
+            </div>
+          </div>
+  </section>
+
+  <section class="carousel">
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/Webp/owner1_1_2400_1x.webp" class="d-block w-50 rounded border border-primary border-5" alt="Picture of owner 1">
+      </div>
+      <div class="carousel-item">
+        <img src="images/Webp/owner2_1_1200_1x.webp" class="d-block w-50 rounded border border-primary border-5" alt="Picture of owner 2">
+      </div>
+      <div class="carousel-item">
+        <img src="images/Webp/location_1_2400_1x.webp" class="d-block w-50 rounded border border-primary border-5" alt="Location">
+      </div>
+    </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+  <footer class="overflow-hidden">
+    <div class="container-fluid">
+      <div data-aos="fade-up" class="row gy-3">
+        <div class="col-12 col-sm-4">
+          <h4>Our Locations</h4>
+          <p><img src="images/SVG/marker.svg" width="15" height="15" alt="Location">31 Northside Rd, Nepean, ON K2H 5Z5</p>
+          <p><img src="images/SVG/marker.svg" width="15" height="15" alt="Location">117 Cyrville road, Ottawa ON K1J 7S6</p>
+        </div>
+
+        <div class="col-12 col-sm-3">
+          <h4>Contacts</h4>
+            <ul class="list-unstyled">
+              <li><img src="images/SVG/Social Icons.svg" width="15" height="15" alt="Facebook"> Facebook</li>
+              <li><img src="images/SVG/insta.svg" width="15" height="15" alt="Instagram"> Instagram</li>
+              <li><img src="images/SVG/envelope.svg" width="15" height="15" alt="Email"> Email</li>
+            </ul>
+        </div>
+
+        <div class="col-12 col-md-5 d-flex justify-content-end crop-box ">
+          <img src="images/SVG/burger.svg" class="img-fluid footer-burger ms-auto" alt="burger">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"></script>
+
+
+<!-- Libraries' scripts -->
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+<!-- Setup code for library -->
+  <!-- AOS -->
+  <script>
+    AOS.init();
+  </script>
+
+
+</body>
+</html>
